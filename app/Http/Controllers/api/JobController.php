@@ -65,7 +65,7 @@ class JobController extends Controller
             'entry_by'    => auth()->id() ?? 1, 
         ]);
 
-        return redirect('/job')->with('success', 'Job opening added successfully.');
+        return redirect()->route('job')->with('success', 'Job opening added successfully.');
     }
 
 

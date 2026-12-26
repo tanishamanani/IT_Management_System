@@ -122,7 +122,7 @@
 <script>
     function deleteApp(id, btn) {
     if(!confirm('Are you sure you want to delete this application?')) return;
-    axios.delete(`/api/career_delete/${id}`)
+    axios.delete(`{{ url('api/career_delete') }}/${id}`)
         .then(res => {
             if(res.data.status === 1) {
                 // 1. Remove the row with an animation

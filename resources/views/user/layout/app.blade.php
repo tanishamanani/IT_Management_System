@@ -8,7 +8,7 @@
   
 
   <!-- Favicons -->
-  <link rel="icon" href="/favicon.ico">
+  <link rel="icon" href="{{ asset('favicon.ico') }}">
   <link href="{{ asset('assets/img/apple-touch-icon.png') }}" rel="apple-touch-icon">
 
   <!-- Fonts -->

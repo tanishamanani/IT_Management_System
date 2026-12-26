@@ -148,7 +148,7 @@ $(document).ready(function() {
 function restoreJob(jobID, btn) {
     if(!confirm('Bring this job back to the active list?')) return;
 
-    axios.post(`/api/jobs/restore/${jobID}`)
+    axios.post(`{{ url('api/jobs/restore') }}/${jobID}`)
         .then(response => {
             if(response.data.status === 1) {
                 $(btn).closest('tr').fadeOut(500, function() {
@@ -165,7 +165,7 @@ function restoreJob(jobID, btn) {
 function forceDeleteJob(jobID, btn) {
     if(!confirm('WARNING: This will permanently delete the job and all related data. This cannot be undone!')) return;
 
-    axios.delete(`/job-openings/force-delete/${jobID}`)
+    axios.delete(`{{ url('job-openings/force-delete') }}/${jobID}`)
         .then(response => {
             if(response.data.status === 1) {
                 $(btn).closest('tr').fadeOut(500, function() {

@@ -198,7 +198,7 @@ public function verifyOtp(Request $request)
     Cookie::queue(Cookie::forget('remember_email'));
 
 
-    return redirect('/login')->with('success', 'Logged out successfully');
+    return redirect()->route('login')->with('success', 'Logged out successfully');
 }
 
 }

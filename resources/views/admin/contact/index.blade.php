@@ -114,7 +114,7 @@ function deleteMessage(id, btn) {
     // Get the CSRF token from the meta tag (standard in Laravel layouts)
     const token = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
 
-    axios.delete(`/admin/contact/${id}`, {
+    axios.delete(`{{ url('admin/contact') }}/${id}`, {
         headers: {
             'X-CSRF-TOKEN': token
         }

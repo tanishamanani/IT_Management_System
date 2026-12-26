@@ -324,7 +324,7 @@
     function deleteHoliday(holidayID, btn) {
         if(!confirm('Are you sure you want to remove this holiday from the system?')) return;
 
-        axios.delete(`/holiday_delete/${holidayID}`, {
+        axios.delete(`{{ url('holiday_delete') }}/${holidayID}`, {
             headers: { 'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content') }
         })
         .then(response => {

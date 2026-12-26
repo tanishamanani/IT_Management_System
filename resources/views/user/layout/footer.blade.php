@@ -248,7 +248,7 @@
     <div class="footer-bottom-content">
       <p>© 2026 <strong>TechSys</strong>. All rights reserved.</p>
       <p class="credits small">
-        Developed by <a href="/">TechSys Solutions</a>
+        Developed by <a href="{{ route('home') }}">TechSys Solutions</a>
       </p>
     </div>
   </div>

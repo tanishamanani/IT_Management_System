@@ -286,7 +286,7 @@ $(document).ready(function() {
 function deleteCareer(careerID, btn) {
     if(!confirm('Are you sure you want to delete this Career Application?')) return;
 
-    axios.delete(`/api/career_delete/${careerID}`)
+    axios.delete(`{{ url('api/career_delete') }}/${careerID}`)
         .then(response => {
             alert(response.data.message);
             if(response.data.status === 1){

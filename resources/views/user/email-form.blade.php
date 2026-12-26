@@ -7,7 +7,7 @@
 @endif
 
 <!-- Test Email Form! The Name input one -->
-<form method="POST" action="/send-email">
+<form method="POST" action="{{ url('/send-email') }}">
     @csrf
 
     <input type="email" name="email" placeholder="Enter email" required>

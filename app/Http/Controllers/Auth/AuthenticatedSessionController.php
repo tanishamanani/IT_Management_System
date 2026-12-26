@@ -45,7 +45,7 @@ class AuthenticatedSessionController extends Controller
 
         Cookie::queue(Cookie::forget('remember_email')); // this line is used to make cookie forgot the email when user logged out
 
-        return redirect('/login')->with('success', 'Logged out successfully');
+        return redirect()->route('login')->with('success', 'Logged out successfully');
 
         
     }

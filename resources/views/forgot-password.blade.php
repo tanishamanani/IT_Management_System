@@ -41,7 +41,7 @@
         </form>
 
         <div class="mt-3">
-          <a href="/login">Back to Login</a>
+          <a href="{{ route('login') }}">Back to Login</a>
         </div>
       </div>
     </div>

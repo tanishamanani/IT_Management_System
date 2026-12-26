@@ -125,8 +125,8 @@
                                         </div><br/>
 
                                         <div class="col-12 text-center">
-                                            <p class="small text-muted mb-0">Already registered? <a href="/login" class="fw-bold text-decoration-none" style="color: #224abe;">Log In</a></p>
-                                            <a href="/" class="text-muted small text-decoration-none">
+                                            <p class="small text-muted mb-0">Already registered? <a href="{{ route('login') }}" class="fw-bold text-decoration-none" style="color: #224abe;">Log In</a></p>
+                                            <a href="{{ route('home') }}" class="text-muted small text-decoration-none">
                                                     <i class="bi bi-house me-1"></i> Home</a>
                                         </div>
                                     </div>

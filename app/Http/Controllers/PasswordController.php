@@ -27,6 +27,6 @@ class PasswordController extends Controller
         $user->save();
 
 
-        return redirect('/login')->with('success', 'Password updated successfully!');
+        return redirect()->route('login')->with('success', 'Password updated successfully!');
     }
 }

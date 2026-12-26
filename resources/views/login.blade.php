@@ -88,13 +88,13 @@
                                         </div>
 
                                         <div class="col-12 text-center">
-                                            <p class="small text-muted mb-0">Don't have an account? <a href="/register" class="fw-bold text-decoration-none" style="color: #224abe;">Create One</a></p>
+                                            <p class="small text-muted mb-0">Don't have an account? <a href="{{ route('register') }}" class="fw-bold text-decoration-none" style="color: #224abe;">Create One</a></p>
                                             <div class="mt-3">
                                                 <a href="{{ route('manual.password') }}" class="text-muted small text-decoration-none">
                                                    <i class="bi bi-shield-lock me-1"></i> Manual Reset
                                                 </a>
                                                 <span class="mx-2 text-muted opacity-50">|</span>
-                                                <a href="/" class="text-muted small text-decoration-none">
+                                                <a href="{{ route('home') }}" class="text-muted small text-decoration-none">
                                                     <i class="bi bi-house me-1"></i> Home
                                                 </a>
                                             </div>

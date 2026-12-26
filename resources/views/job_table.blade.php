@@ -197,7 +197,7 @@ function deleteJob(jobID, btn) {
     if(!confirm('Are you sure you want to Move this job listing to Recycle bin?')) return;
 
     // Use the full /api/ path
-    axios.delete(`/api/job_delete/${jobID}`)
+    axios.delete(`{{ url('api/job_delete') }}/${jobID}`)
         .then(response => {
             // Log the response to see exactly what the server says
             console.log('Server Response:', response.data);
